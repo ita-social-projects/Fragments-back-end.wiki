@@ -1,3 +1,6 @@
+Main source
+https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
+
 Naming conventions
 There are several naming conventions to consider when writing C# code.
 
@@ -18,6 +21,5 @@ Will be finished with suffix Async
 
 Ex: GetIdsAsync()
 
-https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
 
 
