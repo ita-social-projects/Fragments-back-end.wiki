@@ -1,0 +1,1 @@
+https://github.com/ita-social-projects/Fragments-back-end/wiki/Security-Conventions
